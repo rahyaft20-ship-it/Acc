@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>AccountingApp</RootNamespace>
+    <AssemblyName>AccountingApp</AssemblyName>
+    <Title>نرم‌افزار حسابداری</Title>
+    <Company>شرکت نرم‌افزاری</Company>
+    <Product>نرم‌افزار حسابداری</Product>
+    <Description>سیستم جامع حسابداری</Description>
+    <Copyright>Copyright © 2024</Copyright>
+    <Version>1.0.0</Version>
+    <FlowDirection>RightToLeft</FlowDirection>
+  </PropertyGroup>
+</Project>
